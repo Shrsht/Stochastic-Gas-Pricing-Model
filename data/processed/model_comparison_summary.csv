@@ -1,0 +1,4 @@
+Model,N params,Log-likelihood,AIC,BIC,VaR 95%,CVaR 95%,VaR 99%,CVaR 99%,Tail ratio,Coverage (90% CI),KS statistic,KS p-value,Sim skew,Sim kurtosis,Terminal median,Terminal 5th pct,Terminal 95th pct
+Model 1 — OU,7,4838.5,-9663.0,-9618.8,$1.096,$1.309,$1.431,$1.595,1.114,94.0%,0.1022,0.0,-0.001,-0.0,$3.15,$1.78,$5.57
+Model 2 — Two-Factor,6,34029.0,-68045.9,-67999.7,$1.001,$1.238,$1.403,$1.552,1.106,68.7%,0.1415,0.0,-0.001,-0.0,$3.32,$1.88,$5.89
+Model 3 — Regime,21,-2255.9,4587.8,4827.9,$1.997,$2.347,$2.591,$2.697,1.041,88.9%,0.3863,0.0,4.398,604.598,$2.90,$0.88,$14.68
